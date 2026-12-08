@@ -11,13 +11,13 @@ Most SaaS valuation calculators slap a revenue multiple on ARR and call it done.
 
 - **EV/ARR multiple build-up** with 9 source-cited adjustment factors (growth, Rule of 40, NRR, GRR, gross margin, LTV:CAC, revenue mix, size premium, technology modifiers)
 - **Bear / Base / Bull scenarios** anchored to actual M&A transaction data, not public market comps by default
-- **Full DCF model** — builds from ARR → Revenue → COGS → GP → OpEx by line → EBITDA → NOPAT → FCF with WACC-discounted PV and terminal value
-- **ARR Bridge** — first-principles waterfall: Opening + New Logo + Expansion − Contraction − Churn = Closing, with NRR reconciliation check
-- **Cohort retention curves** — 5 vintage cohorts modeled over 7 years, shows whether the installed base self-compounds or erodes
-- **Sensitivity heatmaps** — full model re-computed at every cell (not approximations): ARR Growth × NRR, WACC × terminal growth, Gross Margin × EBITDA Margin
-- **Comparable company table** — enter up to 3 comps side-by-side with best-in-peer highlighting
-- **Diligence scorecard** — weighted 20-item PE-standard checklist (Revenue, Financials, Risk, Legal, Efficiency) with live scoring
-- **Automated risk flags** — threshold-based flags with source citations (ABF Journal, SEG, SaaS Capital, Windsor Drake)
+- **Full DCF model**: builds from ARR → Revenue → COGS → GP → OpEx by line → EBITDA → NOPAT → FCF with WACC-discounted PV and terminal value
+- **ARR Bridge**: first-principles waterfall: Opening + New Logo + Expansion − Contraction − Churn = Closing, with NRR reconciliation check
+- **Cohort retention curves**: 5 vintage cohorts modeled over 7 years, shows whether the installed base self-compounds or erodes
+- **Sensitivity heatmaps**: full model re-computed at every cell (not approximations): ARR Growth × NRR, WACC × terminal growth, Gross Margin × EBITDA Margin
+- **Comparable company table**: enter up to 3 comps side-by-side with best-in-peer highlighting
+- **Diligence scorecard**: weighted 20-item PE-standard checklist (Revenue, Financials, Risk, Legal, Efficiency) with live scoring
+- **Automated risk flags**: threshold-based flags with source citations (ABF Journal, SEG, SaaS Capital, Windsor Drake)
 
 ---
 
